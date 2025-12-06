@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de URL - AIESEC</title>
+    <meta name="description" content="Gerador de URL da AIESEC no Brasil">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Gerador de URL - AIESEC</h1>
+
+        <p>Todos os links criados e compartilhados em QUALQUER meio devem ser gerados por aqui!</p>
+
+        <div class="input-row">
+            <div class="input-extra">
+                <label for="utm_code">Codigo do card:
+                    <button type="button" class="btn btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Insira o codigo do card" id = "botaoCode">
+                    </button>
+                <input type="text" id="utm_code" placeholder="Codigo do card">
+            </div>
+        </div>
+        <span class="erro-mensagem-code" id="erro-mensagem-code"></span>
+
+        <div class="input-row">
+            <div class="input-extra">
+                <label for="utm_name">Nome do membro:
+                    <button type="button" class="btn btn-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Informe o nome do inscrito" id = "botaoName">
+                    </button>
+                <input type="text" id="utm_name" placeholder="Nome do Inscrito">
+            </div>
+        </div>
+        <span id="erro-mensagem-name" class="text-danger"></span>
+
+        <button id="generateBtn" class="btn btn-primary">Gerar URL</button>
+
+        <div class="result-area mt-3">
+            <label for="resultUrl">Url Gerada:</label>
+            <input type="text" id="resultUrl" readonly class="form-control">
+            <button id="copyBtn" class="btn btn-secondary mt-2">Copiar</button>
+        </div>
+        <p id="copyMsg" class="copyMsg mt-2"></p>
+        <p class="copyright mt-4">&copy; AIESEC no Brasil - 2025</p>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModalLong" tabindex="-1" aria-labelledby="exampleModalLongTitle"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Confirme seus dados:</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"
+                        id="botaoFechar"></button>
+                </div>
+                <div class="modal-body">
+                    <pre id="DadosAqui"></pre>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" id="botaoCancelar">Cancelar</button>
+                    <button type="button" class="btn btn-primary" id="botaoConfirmar">Enviar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
