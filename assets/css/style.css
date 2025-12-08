@@ -2,12 +2,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    background-color: #ffffff;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f8fa;
-    color: #003366;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -16,10 +15,8 @@ body {
 }
 
 p {
-
     color: #555555;
     text-align: center;
-
 }
 
 .text-danger {
@@ -49,7 +46,6 @@ p {
     background-color: #ffffff;
     padding: 10px;
     border-radius: 12px;
-    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
     width: 100%;
     overflow-x: hidden;
 }
