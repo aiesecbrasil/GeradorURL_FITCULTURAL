@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    background-color: #ffffff;
 }
 
 body {
@@ -24,7 +23,6 @@ p {
 }
 
 .btn-info {
-
     background-color: #ffffff;
     border-color: #ffffff;
     background-image: url('/tooltip.png');
@@ -32,7 +30,6 @@ p {
     width: 22px;
     height: 22px;
     margin-bottom: 11px;
-
 }
 
 .btn-secondary:hover {
