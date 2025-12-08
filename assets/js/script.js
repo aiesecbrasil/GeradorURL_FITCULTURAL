@@ -101,7 +101,7 @@ function atualizarURL() {
     // - Sem acentos
     // - Sem números
     // - Sem símbolos
-    const regexNome = /^[A-Za-zÀ-ÖØ-öø-ÿ]*$/;
+    const regexNome = /^[A-Za-zÀ-ÖØ-öø-ÿ ]*$/;
 
     if (!regexNome.test(utm_name)) {
         erroMensagemName.textContent = "O nome deve conter apenas letras de A–Z.";
