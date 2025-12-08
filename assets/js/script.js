@@ -117,7 +117,7 @@ function atualizarURL() {
     // ---------------------------------------------------------
     //                     GERAR A URL FINAL
     // ---------------------------------------------------------
-    const fullUrl = `https://mcbazi.typeform.com/to/BFWYegPF#id=${utm_code}&nome=${utm_name}`;
+    const fullUrl = `https://mcbazi.typeform.com/to/BFWYegPF#id=${encodeURIComponent(utm_code)}&nome=${encodeURIComponent(utm_name)}`;
 
     resultUrl.value = fullUrl;
     copyMsg.textContent = "";
