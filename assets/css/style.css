@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -19,17 +19,17 @@ p {
 
     color: #555555;
     text-align: center;
-    
+
 }
 
-.text-danger{
+.text-danger {
     display: block;
 }
 
 .btn-info {
 
-    background-color: #ffffff; 
-    border-color: #ffffff; 
+    background-color: #ffffff;
+    border-color: #ffffff;
     background-image: url('/tooltip.png');
     background-size: contain;
     width: 22px;
@@ -39,8 +39,8 @@ p {
 }
 
 .btn-secondary:hover {
-  background-color: #ffffff; 
-  border-color: #ffffff;
+    background-color: #ffffff;
+    border-color: #ffffff;
 }
 
 .container {
@@ -109,8 +109,9 @@ button:hover {
 }
 
 label[for="resultUrl"] {
-  display: inline-block;
-  white-space: nowrap; /* impede quebra entre palavras */
+    display: inline-block;
+    white-space: nowrap;
+    /* impede quebra entre palavras */
 }
 
 
@@ -187,26 +188,35 @@ label[for="resultUrl"] {
 
 .copyright {
     text-align: center;
-    margin-top: 15px; 
+    margin-top: 15px;
     font-weight: 500;
     width: 100%;
 }
 
-.erro-mensagem-code{
+.erro-mensagem-code {
     position: relative;
-    top:10px;
+    top: 10px;
 }
 
-@media (max-width:768px){
+#DadosAqui {
+    overflow-wrap: break-word;
+    /* força quebra */
+    word-wrap: break-word;
+    /* compatibilidade */
+    white-space: normal;
+    /* permite quebra */
+}
 
-    h1{
+@media (max-width:768px) {
+
+    h1 {
 
         padding-top: 300px;
     }
 
-    .copyright{
+    .copyright {
         text-align: center;
-        margin-top: 15px; 
+        margin-top: 15px;
         font-weight: 500;
         width: 100%;
     }
